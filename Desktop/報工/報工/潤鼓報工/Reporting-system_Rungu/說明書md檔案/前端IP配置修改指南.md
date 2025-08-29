@@ -1,4 +1,4 @@
-# 通產報工系統 - 前端IP配置修改指南
+# 潤股報工系統 - 前端IP配置修改指南
 
 **適用範圍：** 前端React應用程式部署  
 **目的：** 指導如何修改前端API連接IP，以便連接到不同的後端伺服器
@@ -30,7 +30,7 @@
 
 使用任何文字編輯器開啟：
 ```
-C:\Users\user\Desktop\報工\報工\通產報工\Reporting-system\frontend-react\src\api\config.js
+C:\Users\user\Desktop\報工\報工\潤鼓報工\Reporting-system_Rungu\frontend-react\src\api\config.js
 ```
 
 ### 步驟2：找到第3行
@@ -76,7 +76,7 @@ BASE_URL: 'https://your-secure-server.com:7117/api/AREditior',
 
 ```bash
 # 切換到前端目錄
-cd C:\Users\user\Desktop\報工\報工\通產報工\Reporting-system\frontend-react
+cd C:\Users\user\Desktop\報工\報工\潤鼓報工\Reporting-system_Rungu\frontend-react
 
 # 安裝相依套件（如果尚未安裝）
 npm install

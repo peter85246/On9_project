@@ -12,7 +12,7 @@ BASE_URL: 'http://127.0.0.1:7117/api/AREditior' →  通產主機IP：192.168.50
 
 
 # 切換到前端目錄
-cd C:\Users\user\Desktop\報工\報工\通產報工\Reporting-system\frontend-react
+cd C:\Users\user\Desktop\報工\報工\潤鼓報工\Reporting-system_Rungu\frontend-react
 
 # 安裝相依套件（如果尚未安裝）
 npm install
@@ -125,7 +125,7 @@ export const logger = {
 
 // 初始化日誌
 if (API_CONFIG.ENABLE_LOGS) {
-  console.log('🔧 通產 API 配置已載入 (開發模式)');
+  console.log('🔧 潤股 API 配置已載入 (開發模式)');
   console.log('💡 可透過 window.TungsanAPI 查看配置');
 }
 

@@ -158,7 +158,7 @@ export async function searchWorksOrderProcessing(keyword = '') {
 
 // 初始化消息
 if (API_CONFIG.ENABLE_LOGS) {
-  logger.success('通產 API 服務已初始化', { baseURL: API_CONFIG.BASE_URL });
+  logger.success('潤股 API 服務已初始化', { baseURL: API_CONFIG.BASE_URL });
   logger.info('API 整合模式: 真實 API (回退: 啟用)');
 }
 
