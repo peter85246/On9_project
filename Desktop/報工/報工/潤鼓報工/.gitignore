@@ -1,6 +1,6 @@
 # Dependencies
 node_modules/
-/dist
+/node_modules
 /.pnp
 .pnp.js
 
@@ -18,6 +18,7 @@ node_modules/
 .env.production.local
 .env
 
+# Logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
@@ -25,27 +26,28 @@ yarn-error.log*
 # IDE
 .idea/
 .vscode/
-*.swp
-*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 
-# Compiled files
-*.com
-*.class
-*.dll
-*.exe
-*.o
-*.so
+# .NET
+bin/
+obj/
+*.user
+*.userosscache
+*.dbmdl
+*.jfm
+*.pfx
+*.publishsettings
 
-# Packages
-*.7z
-*.dmg
-*.gz
-*.iso
-*.jar
-*.rar
-*.tar
-*.zip
+# Temporary files
+*.tmp
+*.temp
+~$*
 
-# Logs
-*.log
-logs/
+# Database
+*.mdf
+*.ldf
+*.ndf

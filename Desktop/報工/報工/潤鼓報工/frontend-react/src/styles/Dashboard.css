@@ -1,0 +1,1083 @@
+/* 現代化儀表板樣式 */
+
+.dashboard-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f1419 0%, #1a2332 100%);
+  position: relative;
+}
+
+.dashboard-container::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 10% 20%, rgba(37, 99, 235, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 90% 80%, rgba(245, 158, 11, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.dashboard-header {
+  background: var(--bg-glass);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border-color);
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow-md);
+}
+
+.dashboard-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-logo {
+  font-size: 24px;
+  font-weight: 700;
+  background: linear-gradient(
+    45deg,
+    var(--primary-color) 0%,
+    #60a5fa 25%,
+    var(--primary-color) 50%,
+    #3b82f6 75%,
+    var(--primary-color) 100%
+  );
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: glossy-shine 4s ease-in-out infinite;
+  text-shadow: 0 2px 4px rgba(37, 99, 235, 0.1);
+  position: relative;
+}
+
+
+
+.dashboard-user-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.dashboard-user-avatar {
+  width: 36px;
+  height: 36px;
+  background-color: var(--primary-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+}
+
+.dashboard-user-name {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.dashboard-logout {
+  background: none;
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.dashboard-logout:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.dashboard-main {
+  padding: 32px 0;
+  position: relative;
+  z-index: 1;
+}
+
+.dashboard-welcome {
+  background: linear-gradient(135deg, 
+    rgba(37, 99, 235, 0.15) 0%, 
+    rgba(59, 130, 246, 0.12) 25%,
+    rgba(37, 99, 235, 0.08) 100%);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  border-radius: 24px;
+  padding: 32px;
+  margin-bottom: 40px;
+  color: var(--text-primary);
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(37, 99, 235, 0.1);
+  animation: fadeInUp 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+}
+
+.dashboard-welcome:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 64px rgba(37, 99, 235, 0.2);
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+.dashboard-welcome::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+  border-radius: 50%;
+  transform: translate(50%, -50%);
+}
+
+.dashboard-welcome h2 {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.dashboard-welcome p {
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+  font-size: 16px;
+  font-weight: 500;
+  position: relative;
+  z-index: 1;
+}
+
+.dashboard-welcome-button {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  z-index: 1;
+  box-shadow: var(--shadow-sm);
+}
+
+.dashboard-welcome-button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 統計卡片區域 */
+.dashboard-stats {
+  margin-bottom: 32px;
+}
+
+.dashboard-stats-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.dashboard-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.stat-card {
+  background: var(--bg-glass);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 32px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-lg);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  animation: slideInUp 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stat-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+  border-color: var(--border-light);
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gradient-accent);
+}
+
+.stat-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle, rgba(245, 158, 11, 0.1) 0%, transparent 70%);
+  border-radius: 50%;
+  transform: translate(30%, -30%);
+}
+
+.stat-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.stat-card-title {
+  font-size: 14px;
+  color: var(--text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 1.2;
+  position: relative;
+  background: linear-gradient(
+    45deg,
+    var(--text-muted) 0%,
+    var(--primary-color) 50%,
+    var(--text-muted) 100%
+  );
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: glossy-shine 6s ease-in-out infinite;
+}
+
+.stat-card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: white;
+  box-shadow: var(--shadow-md);
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card-icon::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at center, rgba(255, 255, 255, 0.2) 0%, transparent 70%);
+  border-radius: 16px;
+}
+
+.stat-card-icon.in-progress {
+  background: linear-gradient(135deg, var(--success-color) 0%, #34d399 100%);
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+}
+
+.stat-card-icon.completed {
+  background: linear-gradient(135deg, var(--danger-color) 0%, #f87171 100%);
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.3);
+}
+
+.stat-card-icon.pending {
+  background: linear-gradient(135deg, var(--warning-color) 0%, #fbbf24 100%);
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
+}
+
+.stat-card-icon.machines {
+  background: linear-gradient(135deg, var(--info-color) 0%, #38bdf8 100%);
+  box-shadow: 0 0 20px rgba(6, 182, 212, 0.3);
+}
+
+.stat-card-icon.employees {
+  background: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 100%);
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.3);
+}
+
+.stat-card-icon.orders {
+  background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
+}
+
+.stat-card-icon.products {
+  background: linear-gradient(135deg, #10b981 0%, #34d399 100%);
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+}
+
+.stat-card-icon.active-machines {
+  background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+  box-shadow: 0 0 20px rgba(5, 150, 105, 0.3);
+}
+
+.stat-card-icon.total-orders {
+  background: linear-gradient(135deg, var(--primary-color) 0%, #4f46e5 100%);
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+}
+
+.stat-card-icon.incomplete {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
+}
+
+.stat-card-value {
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(
+    45deg,
+    var(--primary-color) 0%,
+    #60a5fa 25%,
+    var(--primary-color) 50%,
+    #3b82f6 75%,
+    var(--primary-color) 100%
+  );
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: glossy-shine 4s ease-in-out infinite;
+  text-shadow: 0 2px 4px rgba(37, 99, 235, 0.1);
+}
+
+.stat-card-subtitle {
+  font-size: 13px;
+  color: var(--text-muted);
+  font-weight: 500;
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 🌟 光澤動態效果 - 與Header相同的光效果 */
+@keyframes glossy-shine {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* 工單列表區域 */
+.dashboard-workorders {
+  margin-bottom: 32px;
+}
+
+.dashboard-workorders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  gap: 16px;
+}
+
+/* 工單標題區域樣式 */
+.workorders-title-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.workorder-click-hint-inline {
+  font-size: 14px;
+  color: var(--text-muted);
+  font-weight: 500;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+.workorder-click-hint-inline:hover {
+  opacity: 1;
+  color: var(--text-secondary);
+}
+
+/* 日期篩選器樣式 */
+.date-filter-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.date-inputs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-glass);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 6px 12px;
+  height: 40px;
+  min-width: 320px;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.date-inputs:hover {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+.date-input {
+  background: transparent;
+  border: none;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-family: inherit;
+  padding: 2px 6px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  min-width: 130px;
+  width: 130px;
+  height: 26px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+.date-input:focus {
+  outline: none;
+  background: rgba(37, 99, 235, 0.1);
+}
+
+.date-input::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  opacity: 0.7;
+  cursor: pointer;
+}
+
+.date-input::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+}
+
+/* 保持日期輸入框文字的原始顏色，只調整彈出框 */
+.date-input {
+  color-scheme: dark;
+  background-color: transparent !important;
+}
+
+/* 只調整日期選擇器的彈出框色彩方案，保持輸入框文字原色 */
+.date-filter-section input[type="date"] {
+  background: transparent;
+}
+
+.date-separator {
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 500;
+  margin: 0 4px;
+}
+
+.clear-date-button {
+  background: var(--danger-color);
+  border: none;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-left: 4px;
+}
+
+.clear-date-button:hover {
+  background: #dc2626;
+  transform: scale(1.1);
+}
+
+.dashboard-workorders-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.dashboard-filters {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  min-height: 40px;
+}
+
+.filter-button {
+  padding: 8px 16px;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  height: 40px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.filter-button:hover,
+.filter-button.active {
+  border-color: var(--primary-color);
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.search-input {
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 14px;
+  width: 180px;
+  height: 40px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+.search-input::placeholder {
+  color: var(--text-muted);
+}
+
+/* 工單表格 */
+.workorder-table-container {
+  background-color: var(--bg-card);
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  margin-top: 20px; /* 添加上邊距，與搜尋欄位分開 */
+}
+
+.workorder-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.workorder-table th {
+  background-color: var(--bg-secondary);
+  padding: 16px 20px;
+  text-align: center;
+  font-weight: 700;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-color);
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.workorder-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.workorder-table tbody tr {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.workorder-table tbody tr:hover {
+  background-color: var(--bg-hover);
+}
+
+.workorder-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: var(--bg-elevated);
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.progress-bar::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--success-color) 0%, #34d399 50%, #10b981 100%);
+  border-radius: 10px;
+  transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-fill::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+.progress-text {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+/* 空狀態 */
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--text-muted);
+}
+
+.empty-state-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+  opacity: 0.5;
+}
+
+.empty-state-title {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: var(--text-secondary);
+}
+
+.empty-state-text {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* 資料區域樣式 */
+.dashboard-section {
+  margin-bottom: 40px;
+  background: var(--bg-card);
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-lg);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.data-table-container {
+  margin-top: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.data-table-container .table {
+  margin: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* 響應式設計 */
+@media (max-width: 768px) {
+  .dashboard-nav {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .dashboard-nav-menu {
+    gap: 16px;
+  }
+  
+  .dashboard-stats-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+  }
+  
+  .dashboard-workorders-header {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  
+  .date-inputs {
+    min-width: 280px;
+  }
+  
+  .search-input {
+    width: 240px;
+  }
+  
+  .dashboard-filters {
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  .search-input {
+    width: 100%;
+    max-width: 200px;
+  }
+  
+  .workorder-table-container {
+    overflow-x: auto;
+  }
+  
+  .workorder-table {
+    min-width: 800px;
+  }
+  
+  .workorder-table th,
+  .workorder-table td {
+    padding: 12px 16px;
+  }
+}
+
+/* 🎨 工單表格樣式 */
+.workorder-table-container {
+  overflow-x: auto;
+  margin-top: 16px;
+}
+
+.workorder-table {
+  min-width: 850px;
+  width: 100%;
+}
+
+.workorder-table th,
+.workorder-table td {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: center;
+  position: relative;
+}
+
+/* 工單表格欄位寬度 */
+.workorder-table th:nth-child(1),
+.workorder-table td:nth-child(1) {
+  width: 120px;
+  min-width: 120px;
+  max-width: 120px;
+}
+
+.workorder-table th:nth-child(2),
+.workorder-table td:nth-child(2) {
+  width: 200px;
+  min-width: 150px;
+  max-width: 250px;
+}
+
+.workorder-table th:nth-child(3),
+.workorder-table td:nth-child(3) {
+  width: 100px;
+  min-width: 80px;
+  max-width: 120px;
+}
+
+.workorder-table th:nth-child(4),
+.workorder-table td:nth-child(4) {
+  width: 100px;
+  min-width: 80px;
+  max-width: 120px;
+}
+
+.workorder-table th:nth-child(5),
+.workorder-table td:nth-child(5) {
+  width: 100px;
+  min-width: 90px;
+  max-width: 110px;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: unset;
+}
+
+.workorder-table th:nth-child(6),
+.workorder-table td:nth-child(6) {
+  width: 160px;
+  min-width: 140px;
+  max-width: 180px;
+}
+
+.workorder-table th:nth-child(7),
+.workorder-table td:nth-child(7) {
+  width: 80px;
+  min-width: 70px;
+  max-width: 90px;
+}
+
+/* 狀態欄位特殊處理 */
+.workorder-table td:nth-child(5) .status-badge {
+  white-space: nowrap;
+  display: inline-block;
+}
+
+/* 🎨 員工表格特殊欄位寬度 - 使用工單樣式但保持欄位空間 */
+.workorder-table.employee-table th:nth-child(1),
+.workorder-table.employee-table td:nth-child(1) {
+  width: 80px;
+  min-width: 70px;
+  max-width: 90px;
+}
+
+.workorder-table.employee-table th:nth-child(2),
+.workorder-table.employee-table td:nth-child(2) {
+  width: 100px;
+  min-width: 90px;
+  max-width: 120px;
+}
+
+.workorder-table.employee-table th:nth-child(3),
+.workorder-table.employee-table td:nth-child(3) {
+  width: 90px;
+  min-width: 80px;
+  max-width: 100px;
+}
+
+.workorder-table.employee-table th:nth-child(4),
+.workorder-table.employee-table td:nth-child(4) {
+  width: 90px;
+  min-width: 80px;
+  max-width: 110px;
+}
+
+.workorder-table.employee-table th:nth-child(5),
+.workorder-table.employee-table td:nth-child(5) {
+  width: 240px;
+  min-width: 200px;
+  max-width: 300px;
+}
+
+/* 🎨 員工EMAIL欄位特殊處理 */
+.employee-email-cell {
+  word-break: break-all;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: unset;
+}
+
+/* 🎨 機台表格特殊欄位寬度 - 使用工單樣式但保持欄位空間 */
+.workorder-table.machine-table th:nth-child(1),
+.workorder-table.machine-table td:nth-child(1) {
+  width: 120px;
+  min-width: 100px;
+  max-width: 140px;
+}
+
+.workorder-table.machine-table th:nth-child(2),
+.workorder-table.machine-table td:nth-child(2) {
+  width: 180px;
+  min-width: 150px;
+  max-width: 220px;
+}
+
+.workorder-table.machine-table th:nth-child(3),
+.workorder-table.machine-table td:nth-child(3) {
+  width: 150px;
+  min-width: 120px;
+  max-width: 180px;
+}
+
+.workorder-table.machine-table th:nth-child(4),
+.workorder-table.machine-table td:nth-child(4) {
+  width: 150px;
+  min-width: 120px;
+  max-width: 180px;
+}
+
+.workorder-table.machine-table th:nth-child(5),
+.workorder-table.machine-table td:nth-child(5) {
+  width: 140px;
+  min-width: 120px;
+  max-width: 160px;
+}
+
+.workorder-table.machine-table th:nth-child(6),
+.workorder-table.machine-table td:nth-child(6) {
+  width: 140px;
+  min-width: 120px;
+  max-width: 160px;
+}
+
+/* 🎨 調整儀表板工單區域邊距 */
+.dashboard-workorders {
+  margin-bottom: 40px;
+}
+
+/* 🎨 現代化切換按鈕樣式 */
+.modern-toggle-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.2);
+}
+
+.modern-toggle-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.3);
+  background: linear-gradient(135deg, var(--primary-light) 0%, var(--primary-color) 100%);
+}
+
+.modern-toggle-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.2);
+}
+
+.toggle-icon {
+  font-size: 16px;
+  line-height: 1;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.1));
+}
+
+.toggle-text {
+  line-height: 1;
+}
+
+/* 🎨 統一區域內容樣式 */
+.section-content {
+  background: var(--bg-glass);
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid var(--border-color);
+  backdrop-filter: blur(20px);
+  margin-top: 16px;
+}
+
+/* 🎨 工單列表區域的表格容器特殊間距 */
+.workorder-list-wrapper .workorder-table-container {
+  margin-top: 24px; /* 工單列表特別需要更多間距 */
+}
+
+/* 🎨 更新區域標題樣式 */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.section-title {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* 🎨 工單列表特殊樣式 - 移除重複的邊距和背景 */
+.section-content .dashboard-workorders-header {
+  margin-bottom: 0;
+  background: none;
+  padding: 0;
+  border: none;
+}
+
+.section-content .workorder-table-container {
+  margin-top: 20px; /* 保持與搜尋欄位的間距 */
+  background: none;
+  border: none;
+  border-radius: 0;
+}
+
+/* 🎨 工單行點擊樣式 */
+.workorder-row-clickable {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.workorder-row-clickable:hover {
+  background-color: rgba(37, 99, 235, 0.1) !important;
+}
+
+.workorder-row-clickable:active {
+  background-color: rgba(37, 99, 235, 0.2) !important;
+}

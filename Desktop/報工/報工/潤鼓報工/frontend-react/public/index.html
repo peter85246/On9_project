@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/logo-v4.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo-v4.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0ea5e9" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="潤股工業報工管理系統 - 現代化工業 4.0 解決方案"
+    />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <title>潤股報工管理系統</title>
+    
+    <!-- 修復 ResizeObserver 錯誤 -->
+    <script>
+      // 捕獲 ResizeObserver 錯誤並靜默處理
+      window.addEventListener('error', function(e) {
+        if (e.message === 'ResizeObserver loop completed with undelivered notifications.' || 
+            e.message.includes('ResizeObserver loop limit exceeded')) {
+          e.stopImmediatePropagation();
+          return false;
+        }
+      });
+    </script>
+  </head>
+  <body>
+    <noscript>您需要啟用 JavaScript 才能執行此應用程式。</noscript>
+    <div id="root"></div>
+  </body>
+</html>

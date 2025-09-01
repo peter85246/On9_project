@@ -150,13 +150,18 @@ const WorkOrderList = ({ onWorkOrderClick }) => {
     // 日期範圍篩選
     if (startDate || endDate) {
       filtered = filtered.filter(order => {
-        // 使用開始生產時間進行篩選，如果沒有則使用訂單日期
-        const orderDate = order.start_time || order.order_date;
+        // 使用訂單日期進行篩選
+        const orderDate = order.order_Date;
         if (!orderDate) return false;
         
         const orderDateTime = new Date(orderDate);
         const start = startDate ? new Date(startDate) : null;
         const end = endDate ? new Date(endDate) : null;
+        
+        // 設定起始日期為當天的00:00:00
+        if (start) {
+          start.setHours(0, 0, 0, 0);
+        }
         
         // 設定結束日期為當天的23:59:59
         if (end) {
@@ -337,7 +342,7 @@ const WorkOrderList = ({ onWorkOrderClick }) => {
       </div>
 
       {/* 🔧 顯示篩選狀態摘要 */}
-      {filteredOrders.length > 0 && (
+      {/* {filteredOrders.length > 0 && (
         <div className="filter-summary" style={{
           padding: '12px 16px',
           backgroundColor: '#f8f9fa',
@@ -352,7 +357,7 @@ const WorkOrderList = ({ onWorkOrderClick }) => {
             {(startDate || endDate) && <span style={{color: '#6c757d'}}> (日期篩選已啟用)</span>}
           </span>
         </div>
-      )}
+      )} */}
 
       <div className="workorder-table-container">
         {filteredOrders.length === 0 ? (

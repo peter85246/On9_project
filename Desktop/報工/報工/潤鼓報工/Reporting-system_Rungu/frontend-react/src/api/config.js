@@ -1,6 +1,7 @@
 // API 配置和智能日誌系統
 export const API_CONFIG = {
   BASE_URL: 'http://127.0.0.1:7117/api/AREditior',
+  // BASE_URL: 'http://192.168.1.10:7117/api/AREditior',
   TIMEOUT: 60000, // 60秒超時
   RETRY_ATTEMPTS: 2,
   SUCCESS_CODE: '0000',
@@ -8,7 +9,7 @@ export const API_CONFIG = {
 };
 /*
 # 打包前端 修改IP串聯資料庫
-BASE_URL: 'http://127.0.0.1:7117/api/AREditior' →  通產主機IP：192.168.50.49:7117 
+BASE_URL: 'http://127.0.0.1:7117/api/AREditior' →  潤股主機IP：192.168.1.10:7117
 
 
 # 切換到前端目錄
