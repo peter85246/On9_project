@@ -1,0 +1,61 @@
+.settings-page {
+  padding: 48px 0;
+  background: #F8F8F8;
+  min-height: calc(100vh - 200px);
+}
+
+.settings-card {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.settings-card h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 24px;
+}
+
+.security-section {
+  margin-top: 16px;
+}
+
+.security-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: #F8F8F8;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.security-item h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #000000;
+}
+
+.security-desc {
+  font-size: 14px;
+  color: #666666;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .settings-page {
+    padding: 24px 0;
+  }
+
+  .security-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .security-item button {
+    width: 100%;
+  }
+}

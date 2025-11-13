@@ -1,0 +1,143 @@
+.account-page {
+  padding: 48px 0;
+  background: #F8F8F8;
+  min-height: calc(100vh - 200px);
+}
+
+.account-page .page-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+/* Profile Card */
+.profile-card {
+  text-align: center;
+  height: 100%;
+}
+
+.profile-header {
+  padding: 24px 0;
+  border-bottom: 1px solid #F0F0F0;
+  margin-bottom: 24px;
+}
+
+.profile-avatar {
+  background: linear-gradient(135deg, #F5E6D3 0%, #000000 100%);
+  margin-bottom: 16px;
+}
+
+.profile-header h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #000000;
+}
+
+.user-email {
+  color: #666666;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.edit-profile-btn {
+  margin-top: 12px;
+}
+
+.profile-info {
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.logout-btn {
+  margin-top: 24px;
+}
+
+/* Quick Actions */
+.action-card {
+  text-align: center;
+  height: 100%;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.action-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.action-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.action-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #000000;
+}
+
+.action-card p {
+  font-size: 14px;
+  color: #666666;
+  margin: 0;
+}
+
+/* Stats Card */
+.stats-card {
+  margin-top: 24px;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #666666;
+}
+
+/* Activity Card */
+.activity-card {
+  margin-top: 24px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 48px 0;
+  color: #999999;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .account-page {
+    padding: 24px 0;
+  }
+
+  .account-page .page-title {
+    font-size: 24px;
+    margin-bottom: 24px;
+  }
+
+  .action-icon {
+    font-size: 36px;
+  }
+
+  .action-card h3 {
+    font-size: 16px;
+  }
+
+  .stat-value {
+    font-size: 24px;
+  }
+}

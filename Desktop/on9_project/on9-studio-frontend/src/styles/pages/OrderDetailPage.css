@@ -1,0 +1,197 @@
+.order-detail-page {
+  padding: 48px 0;
+  background: #F8F8F8;
+  min-height: calc(100vh - 200px);
+}
+
+.order-number {
+  color: #666666;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.status-card {
+  margin-bottom: 24px;
+}
+
+.status-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.status-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.timeline-card,
+.items-card,
+.info-card {
+  margin-bottom: 24px;
+}
+
+.timeline-status {
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 4px;
+}
+
+.timeline-time {
+  font-size: 14px;
+  color: #666666;
+  margin: 0;
+}
+
+.tracking-info {
+  margin-top: 16px;
+  padding: 12px;
+  background: #F8F8F8;
+  border-radius: 8px;
+}
+
+.tracking-info p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #F0F0F0;
+}
+
+.order-item:last-child {
+  border-bottom: none;
+}
+
+.item-image {
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-info h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #000000;
+}
+
+.item-specs {
+  font-size: 14px;
+  color: #666666;
+  margin-bottom: 4px;
+}
+
+.item-price {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+  margin: 0;
+}
+
+.item-quantity {
+  font-size: 16px;
+  color: #666666;
+  min-width: 40px;
+  text-align: center;
+}
+
+.item-total {
+  font-size: 18px;
+  font-weight: 700;
+  color: #000000;
+  min-width: 120px;
+  text-align: right;
+}
+
+.order-summary {
+  padding: 16px 0;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.summary-row.total {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 2px solid #F0F0F0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.total-amount {
+  font-size: 24px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  padding: 24px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .order-detail-page {
+    padding: 24px 0;
+  }
+
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .status-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .order-item {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .item-image {
+    width: 80px !important;
+    height: 80px !important;
+  }
+
+  .item-info {
+    flex-basis: 100%;
+  }
+
+  .item-info h3 {
+    font-size: 14px;
+  }
+
+  .item-total {
+    min-width: auto;
+    flex-basis: 100%;
+    text-align: left;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .action-buttons button {
+    width: 100%;
+  }
+}

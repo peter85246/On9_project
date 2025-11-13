@@ -1,0 +1,109 @@
+{
+  "common": {
+    "home": "ホーム",
+    "products": "商品",
+    "about": "私たちについて",
+    "contact": "お問い合わせ",
+    "faq": "よくある質問",
+    "cart": "カート",
+    "login": "ログイン",
+    "register": "登録",
+    "logout": "ログアウト",
+    "search": "検索",
+    "viewAll": "すべて見る",
+    "addToCart": "カートに追加",
+    "buyNow": "今すぐ購入",
+    "price": "価格",
+    "size": "サイズ",
+    "color": "色",
+    "quantity": "数量",
+    "total": "合計",
+    "checkout": "チェックアウト",
+    "myAccount": "マイアカウント",
+    "orders": "注文履歴",
+    "favorites": "お気に入り"
+  },
+  "header": {
+    "slogan": "ただの服装ではなく、毎日の小さな気持ち",
+    "subSlogan": "外出前の悩みを少し減らします"
+  },
+  "home": {
+    "hero": {
+      "title": "on9.studio",
+      "subtitle": "2024年秋冬新作セール中",
+      "shopNow": "今すぐ購入"
+    },
+    "newArrivals": "新着商品",
+    "hotSales": "人気商品",
+    "brandStory": "ブランドストーリー"
+  },
+  "products": {
+    "all": "すべての商品",
+    "tops": "トップス",
+    "bottoms": "ボトムス",
+    "dresses": "ワンピース",
+    "outerwear": "アウター",
+    "accessories": "アクセサリー",
+    "sortBy": "並び替え",
+    "priceAsc": "価格：低い順",
+    "priceDesc": "価格：高い順",
+    "newest": "新着順",
+    "popular": "人気順",
+    "filter": "フィルター",
+    "reset": "リセット"
+  },
+  "productDetail": {
+    "description": "商品説明",
+    "specifications": "仕様",
+    "sizeChart": "サイズ表",
+    "shippingInfo": "配送情報",
+    "returnPolicy": "返品・交換について",
+    "relatedProducts": "関連商品"
+  },
+  "cart": {
+    "title": "ショッピングカート",
+    "empty": "カートは空です",
+    "continueShopping": "買い物を続ける",
+    "removeItem": "削除",
+    "subtotal": "小計",
+    "shipping": "送料",
+    "tax": "税",
+    "discount": "割引"
+  },
+  "auth": {
+    "loginTitle": "ログイン",
+    "registerTitle": "会員登録",
+    "email": "メールアドレス",
+    "password": "パスワード",
+    "confirmPassword": "パスワード確認",
+    "name": "お名前",
+    "phone": "電話番号",
+    "rememberMe": "ログイン状態を保持",
+    "forgotPassword": "パスワードをお忘れですか？",
+    "noAccount": "アカウントをお持ちでない方",
+    "hasAccount": "すでにアカウントをお持ちですか？",
+    "signUp": "登録",
+    "signIn": "ログイン"
+  },
+  "footer": {
+    "customerService": "カスタマーサービス",
+    "shoppingGuide": "ショッピングガイド",
+    "privacyPolicy": "プライバシーポリシー",
+    "termsOfService": "利用規約",
+    "followUs": "フォローする",
+    "copyright": "© 2024 on9.studio 無断転載禁止"
+  },
+  "about": {
+    "title": "on9.studioについて",
+    "brandStory": "ブランドストーリー",
+    "vision": "ビジョン",
+    "values": "価値観"
+  },
+  "faq": {
+    "title": "よくある質問",
+    "orderTitle": "注文について",
+    "shippingTitle": "配送について",
+    "returnTitle": "返品・交換について",
+    "paymentTitle": "お支払いについて"
+  }
+}

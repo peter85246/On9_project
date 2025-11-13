@@ -1,0 +1,180 @@
+.orders-page {
+  padding: 48px 0;
+  background: #F8F8F8;
+  min-height: calc(100vh - 200px);
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.page-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: #000000;
+  margin: 0;
+}
+
+.orders-card {
+  background: #FFFFFF;
+}
+
+.orders-list {
+  margin-top: 24px;
+}
+
+.order-item {
+  margin-bottom: 24px;
+  border-radius: 8px;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #F0F0F0;
+  margin-bottom: 16px;
+}
+
+.order-number {
+  font-weight: 600;
+  color: #000000;
+  margin-right: 16px;
+}
+
+.order-date {
+  color: #666666;
+  font-size: 14px;
+}
+
+.order-items {
+  margin-bottom: 16px;
+}
+
+.order-item-detail {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #F5F5F5;
+}
+
+.order-item-detail:last-child {
+  border-bottom: none;
+}
+
+.item-image {
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-info h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #000000;
+}
+
+.item-specs {
+  font-size: 14px;
+  color: #666666;
+  margin-bottom: 4px;
+}
+
+.item-price {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+  margin: 0;
+}
+
+.item-quantity {
+  font-size: 16px;
+  color: #666666;
+  min-width: 40px;
+  text-align: center;
+}
+
+.order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+  border-top: 1px solid #F0F0F0;
+}
+
+.order-total {
+  font-size: 16px;
+  color: #000000;
+}
+
+.total-amount {
+  font-size: 20px;
+  font-weight: 700;
+  color: #000000;
+  margin-left: 8px;
+}
+
+.order-actions {
+  display: flex;
+  gap: 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .orders-page {
+    padding: 24px 0;
+  }
+
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .page-title {
+    font-size: 24px;
+  }
+
+  .order-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .order-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .order-actions {
+    width: 100%;
+  }
+
+  .order-actions button {
+    flex: 1;
+  }
+
+  .item-image {
+    width: 60px !important;
+    height: 60px !important;
+  }
+
+  .item-info h4 {
+    font-size: 14px;
+  }
+
+  .item-specs,
+  .item-price {
+    font-size: 12px;
+  }
+}

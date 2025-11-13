@@ -1,0 +1,6 @@
+.contact-page { padding: 48px 0; background: #F8F8F8; min-height: 70vh; }
+.contact-info-card, .contact-form-card { border-radius: 12px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); }
+.contact-item { display: flex; gap: 20px; margin-bottom: 32px; }
+.contact-icon { font-size: 32px; color: #000000; }
+.contact-item h4 { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+.contact-hours { color: #666666; font-size: 14px; margin: 4px 0; }

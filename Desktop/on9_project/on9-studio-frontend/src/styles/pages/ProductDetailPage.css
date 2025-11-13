@@ -1,0 +1,327 @@
+.product-detail-page {
+  padding: 32px 0 64px;
+  background: #FFFFFF;
+}
+
+.breadcrumb {
+  margin-bottom: 32px;
+}
+
+.breadcrumb .ant-breadcrumb-link {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.breadcrumb .ant-breadcrumb-link:hover {
+  color: #666666;
+}
+
+/* 商品圖片區 */
+.product-images {
+  position: sticky;
+  top: 100px;
+}
+
+.main-image {
+  position: relative;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #F8F8F8;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.main-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.product-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 6px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #FFFFFF;
+  z-index: 1;
+}
+
+.product-badge.new {
+  background-color: #52C41A;
+}
+
+.product-badge.discount {
+  background-color: #FF4D4F;
+}
+
+.thumbnail-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 12px;
+}
+
+.thumbnail {
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.thumbnail:hover {
+  border-color: #CCCCCC;
+}
+
+.thumbnail.active {
+  border-color: #000000;
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  display: block;
+}
+
+/* 商品資訊區 */
+.product-info {
+  padding: 0;
+}
+
+.product-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 16px;
+}
+
+.product-price {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.original-price {
+  font-size: 20px;
+  color: #999999;
+  text-decoration: line-through;
+}
+
+.sale-price {
+  font-size: 32px;
+  font-weight: 700;
+  color: #FF4D4F;
+}
+
+.current-price {
+  font-size: 32px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.discount-badge {
+  padding: 4px 12px;
+  background: #FFF1F0;
+  color: #FF4D4F;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.product-description {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #666666;
+}
+
+/* 選項區域 */
+.option-section {
+  margin-bottom: 24px;
+}
+
+.option-section h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 12px;
+}
+
+.size-options,
+.color-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.size-btn,
+.color-btn {
+  height: 44px;
+  min-width: 60px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.size-btn.ant-radio-button-wrapper-checked,
+.color-btn.ant-radio-button-wrapper-checked {
+  background: #000000;
+  border-color: #000000;
+  color: #FFFFFF;
+}
+
+.quantity-input {
+  width: 120px;
+  margin-right: 16px;
+}
+
+.stock-info {
+  color: #666666;
+  font-size: 14px;
+}
+
+/* 操作按鈕 */
+.action-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.add-to-cart-btn,
+.buy-now-btn {
+  flex: 1;
+  height: 52px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.buy-now-btn.ant-btn-primary {
+  background: #000000;
+  border-color: #000000;
+}
+
+.favorite-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: 8px;
+  font-size: 20px;
+}
+
+/* 詳細資訊標籤 */
+.product-details-tabs {
+  margin: 64px 0;
+  padding: 32px;
+  background: #F8F8F8;
+  border-radius: 12px;
+}
+
+.tab-content {
+  padding: 24px 0;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #333333;
+}
+
+.tab-content h4 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.tab-content ul {
+  margin-left: 20px;
+}
+
+.tab-content li {
+  margin-bottom: 8px;
+}
+
+.specifications-list {
+  list-style: none;
+  margin-left: 0;
+}
+
+.specifications-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid #E5E5E5;
+}
+
+.specifications-list li:last-child {
+  border-bottom: none;
+}
+
+/* 相關商品 */
+.related-products {
+  margin-top: 64px;
+}
+
+.related-products .section-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 32px;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+.related-products .section-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: #F5E6D3;
+}
+
+/* 響應式設計 */
+@media (max-width: 768px) {
+  .product-detail-page {
+    padding: 24px 0 48px;
+  }
+
+  .product-images {
+    position: static;
+  }
+
+  .product-title {
+    font-size: 24px;
+  }
+
+  .product-price {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .sale-price,
+  .current-price {
+    font-size: 28px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .favorite-btn {
+    width: 100%;
+  }
+
+  .product-details-tabs {
+    padding: 16px;
+    margin: 32px 0;
+  }
+
+  .related-products {
+    margin-top: 32px;
+  }
+
+  .related-products .section-title {
+    font-size: 22px;
+  }
+}

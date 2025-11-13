@@ -1,0 +1,109 @@
+{
+  "common": {
+    "home": "首页",
+    "products": "商品",
+    "about": "关于我们",
+    "contact": "联络我们",
+    "faq": "常见问题",
+    "cart": "购物车",
+    "login": "登入",
+    "register": "注册",
+    "logout": "登出",
+    "search": "搜寻",
+    "viewAll": "查看全部",
+    "addToCart": "加入购物车",
+    "buyNow": "立即购买",
+    "price": "价格",
+    "size": "尺寸",
+    "color": "颜色",
+    "quantity": "数量",
+    "total": "总计",
+    "checkout": "结帐",
+    "myAccount": "会员中心",
+    "orders": "我的订单",
+    "favorites": "我的收藏"
+  },
+  "header": {
+    "slogan": "不只是穿搭，是每天的小小心情",
+    "subSlogan": "让妳出门前少一点烦恼"
+  },
+  "home": {
+    "hero": {
+      "title": "on9.studio",
+      "subtitle": "2024秋冬新品热卖中",
+      "shopNow": "立即选购"
+    },
+    "newArrivals": "新品上市",
+    "hotSales": "热销商品",
+    "brandStory": "品牌理念"
+  },
+  "products": {
+    "all": "全部商品",
+    "tops": "上衣",
+    "bottoms": "裤装",
+    "dresses": "洋装",
+    "outerwear": "外套",
+    "accessories": "配件",
+    "sortBy": "排序方式",
+    "priceAsc": "价格由低至高",
+    "priceDesc": "价格由高至低",
+    "newest": "最新上架",
+    "popular": "热门商品",
+    "filter": "筛选",
+    "reset": "重置"
+  },
+  "productDetail": {
+    "description": "商品描述",
+    "specifications": "商品规格",
+    "sizeChart": "尺寸表",
+    "shippingInfo": "配送资讯",
+    "returnPolicy": "退换货说明",
+    "relatedProducts": "相关商品"
+  },
+  "cart": {
+    "title": "购物车",
+    "empty": "购物车是空的",
+    "continueShopping": "继续购物",
+    "removeItem": "移除商品",
+    "subtotal": "小计",
+    "shipping": "运费",
+    "tax": "税金",
+    "discount": "折扣"
+  },
+  "auth": {
+    "loginTitle": "会员登入",
+    "registerTitle": "会员注册",
+    "email": "电子邮件",
+    "password": "密码",
+    "confirmPassword": "确认密码",
+    "name": "姓名",
+    "phone": "电话",
+    "rememberMe": "记住我",
+    "forgotPassword": "忘记密码？",
+    "noAccount": "还没有帐号？",
+    "hasAccount": "已有帐号？",
+    "signUp": "注册",
+    "signIn": "登入"
+  },
+  "footer": {
+    "customerService": "客户服务",
+    "shoppingGuide": "购物须知",
+    "privacyPolicy": "隐私权政策",
+    "termsOfService": "服务条款",
+    "followUs": "关注我们",
+    "copyright": "© 2024 on9.studio 版权所有"
+  },
+  "about": {
+    "title": "关于 on9.studio",
+    "brandStory": "品牌故事",
+    "vision": "品牌愿景",
+    "values": "品牌价值"
+  },
+  "faq": {
+    "title": "常见问题",
+    "orderTitle": "订购相关",
+    "shippingTitle": "配送相关",
+    "returnTitle": "退换货相关",
+    "paymentTitle": "付款相关"
+  }
+}

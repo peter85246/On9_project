@@ -1,0 +1,109 @@
+{
+  "common": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About Us",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "cart": "Cart",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "search": "Search",
+    "viewAll": "View All",
+    "addToCart": "Add to Cart",
+    "buyNow": "Buy Now",
+    "price": "Price",
+    "size": "Size",
+    "color": "Color",
+    "quantity": "Quantity",
+    "total": "Total",
+    "checkout": "Checkout",
+    "myAccount": "My Account",
+    "orders": "My Orders",
+    "favorites": "My Favorites"
+  },
+  "header": {
+    "slogan": "Not just outfits, but daily little moods",
+    "subSlogan": "Making your morning choices a little easier"
+  },
+  "home": {
+    "hero": {
+      "title": "on9.studio",
+      "subtitle": "2024 Fall/Winter Collection Hot Sale",
+      "shopNow": "Shop Now"
+    },
+    "newArrivals": "New Arrivals",
+    "hotSales": "Hot Sales",
+    "brandStory": "Brand Story"
+  },
+  "products": {
+    "all": "All Products",
+    "tops": "Tops",
+    "bottoms": "Bottoms",
+    "dresses": "Dresses",
+    "outerwear": "Outerwear",
+    "accessories": "Accessories",
+    "sortBy": "Sort By",
+    "priceAsc": "Price: Low to High",
+    "priceDesc": "Price: High to Low",
+    "newest": "Newest",
+    "popular": "Popular",
+    "filter": "Filter",
+    "reset": "Reset"
+  },
+  "productDetail": {
+    "description": "Description",
+    "specifications": "Specifications",
+    "sizeChart": "Size Chart",
+    "shippingInfo": "Shipping Info",
+    "returnPolicy": "Return Policy",
+    "relatedProducts": "Related Products"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "continueShopping": "Continue Shopping",
+    "removeItem": "Remove Item",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "tax": "Tax",
+    "discount": "Discount"
+  },
+  "auth": {
+    "loginTitle": "Member Login",
+    "registerTitle": "Member Register",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "name": "Name",
+    "phone": "Phone",
+    "rememberMe": "Remember Me",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signUp": "Sign Up",
+    "signIn": "Sign In"
+  },
+  "footer": {
+    "customerService": "Customer Service",
+    "shoppingGuide": "Shopping Guide",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "followUs": "Follow Us",
+    "copyright": "© 2024 on9.studio All Rights Reserved"
+  },
+  "about": {
+    "title": "About on9.studio",
+    "brandStory": "Brand Story",
+    "vision": "Vision",
+    "values": "Values"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "orderTitle": "Orders",
+    "shippingTitle": "Shipping",
+    "returnTitle": "Returns",
+    "paymentTitle": "Payment"
+  }
+}
